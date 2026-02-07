@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Rose Day Aadya 🌹 | From Sakuu</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffe3e3);
+  overflow-x:hidden;
+  transition:1s;
+}
+.night{background:radial-gradient(circle at top,#0f2027,#203a43,#000);color:white}
+section{min-height:100vh;padding:60px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.rose{font-size:100px;animation:spin 6s linear infinite}
+h1{font-size:3.5rem}
+.btn{padding:14px 30px;border:none;border-radius:40px;background:#ff3366;color:white;font-size:18px;cursor:pointer;transition:.3s;margin:12px;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.btn:hover{transform:translateY(-6px) scale(1.06);background:#ff1744}
+.card{background:rgba(255,255,255,.9);padding:30px;border-radius:25px;max-width:850px;margin:15px;line-height:1.7;font-size:18px}
+.night .card{background:rgba(0,0,0,.55)}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.heart{position:fixed;bottom:-20px;font-size:22px;animation:rise 6s linear infinite;opacity:.85}
+@keyframes rise{to{transform:translateY(-110vh)}}
+.star{position:fixed;width:2px;height:2px;background:white;animation:twinkle 3s infinite}
+@keyframes twinkle{50%{opacity:.2}}
+.slideshow img{width:260px;border-radius:20px;margin:10px;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-15px)}}
+.chat{max-width:600px;text-align:left}
+.bubble{background:#ffdde5;padding:14px 18px;border-radius:20px;margin:10px 0;animation:fade 1s forwards;opacity:0}
+.night .bubble{background:#2c5364}
+@keyframes fade{to{opacity:1}}
+</style>
+</head>
+<body><audio id="bgm" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_3c1c2c12da.mp3" type="audio/mpeg">
+</audio><section>
+<div class="rose">🌹</div>
+<h1>Happy Rose Day Aadya</h1>
+<p>From your Sakuu — with infinite love, care & respect ✨</p>
+<button class="btn" onclick="playMusic();scrollToSection('letter')">Enter My World 💖</button>
+<button class="btn" onclick="toggleNight()">Night Mode 🌙</button>
+</section><section id="letter">
+<div class="card">
+<h2>A Special Letter From Sakuu 💌</h2>
+<p id="typing"></p>
+</div>
+<button class="btn" onclick="scrollToSection('chat')">See Our Vibe 💬</button>
+</section><section id="chat">
+<div class="card chat">
+<h2>Our Cute & Caring Conversation 💖</h2>
+<div class="bubble">Aadya: You know na Sakuu, sometimes I act mature but I'm still soft inside 🥺</div>
+<div class="bubble">Sakuu: I know... and that's what makes you beautiful 💗</div>
+<div class="bubble">Aadya: You always understand me 😭</div>
+<div class="bubble">Sakuu: Always. No matter what. 🌙</div>
+<div class="bubble">Aadya: Promise?</div>
+<div class="bubble">Sakuu: Always here as a caring friend 🤍</div>
+</div>
+<button class="btn" onclick="scrollToSection('gallery')">Memory Wall 📸</button>
+</section><section id="gallery">
+<div class="card">
+<h2>Our Memory Wall 📸</h2>
+<p>Replace images here with your favorite memories 💕</p>
+<div class="slideshow">
+<img src="https://picsum.photos/300/300?1">
+<img src="https://picsum.photos/300/300?2">
+<img src="https://picsum.photos/300/300?3">
+</div>
+</div>
+<button class="btn" onclick="scrollToSection('gift')">Open Your Gift 🎁</button>
+</section><section id="gift">
+<div class="card">
+<h2>Virtual Gift Box 🎁</h2>
+<p id="giftMsg">Tap to open your surprise 💝</p>
+<button class="btn" onclick="openGift()">Open 🎀</button>
+</div>
+<button class="btn" onclick="scrollToSection('final')">Final Message 💗</button>
+</section><section id="writer">
+<div class="card">
+<h2>Our Writer Souls ✍️📖</h2>
+<p>
+Sakuu loves to write… and Aadya is writing a book too. That makes this bond even more special. 💫
+Two minds that love stories, emotions, imagination and meaning — meeting in the same universe.
+</p>
+<p>
+Here’s a tiny creative corner just for you, Aadya. Write, imagine, dream — because writers turn
+feelings into magic. ✨
+</p><h3>Mini Writing Game: Build A Story Together 🪄</h3>
+<p id="story">Once upon a time, there was a girl who believed in herself and kept moving forward…</p>
+<button class="btn" onclick="continueStory()">Continue the Story ➜</button><h3>Poem Generator For Aadya 🌸</h3>
+<p id="poem">Click to receive a soft poetic line</p>
+<button class="btn" onclick="newPoem()">Generate ✨</button>
+</div>
+<button class="btn" onclick="scrollToSection('final')">Final Message 💗</button>
+</section><section id="final">
+<div class="card">
+<h2>For My Precious Aadya 🌹</h2>
+<p>Aadya, you are emotional, mature, funny and incredibly strong. You handle responsibilities gracefully, hide your worries behind smiles, and still manage to spread happiness. Sakuu truly admires your heart, your strength, and your softness.</p>
+<p>May your life always be filled with chocolates 🍫, golgappe 🥙, thrilling cricket matches 🏏, Abhishek Sharma sixes 🔥 and endless smiles.</p>
+<h3>All The Best For Your Annual Exams 🌟</h3>
+<p>Stay calm, stay confident and believe in yourself. You are capable of amazing things. Sakuu is always cheering for you 💪✨</p>
+</div>
+</section><footer>Made with 💖, respect, care and warmth by Sakuu — only for Aadya</footer><script>
+  const storyParts=[
+    "She faced challenges bravely and learned from every fall.",
+    "Her heart stayed kind, even when the world felt heavy.",
+    "She trusted her journey and kept writing her own destiny.",
+    "And one day, her story inspired many others to believe too."
+  ];
+  let sIndex=0;
+  function continueStory(){
+    if(sIndex<storyParts.length){
+      document.getElementById('story').innerText+=" "+storyParts[sIndex];
+      sIndex++;
+    }
+  }
+
+  const poems=[
+    "In quiet nights, your dreams learn how to fly.",
+    "Your words are soft lights in a busy world.",
+    "Every page you write becomes a gentle miracle.",
+    "Your thoughts bloom like stars in the dark sky.",
+    "Keep writing — the world needs your voice."
+  ];
+  function newPoem(){
+    document.getElementById('poem').innerText=
+      poems[Math.floor(Math.random()*poems.length)];
+  }
+
+function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+function playMusic(){document.getElementById('bgm').play()}
+function toggleNight(){document.body.classList.toggle('night');starry()}
+
+const text="Aadya… in this fast and noisy world, your presence feels like calm rain. You are soft, emotional, mature and funny all at once. You understand pain, respect emotions and still keep smiling. Sakuu just wants you to always feel protected, valued and special. You deserve respect, happiness, confidence and endless positivity.";
+let i=0;function typeEffect(){if(i<text.length){document.getElementById('typing').innerHTML+=text.charAt(i);i++;setTimeout(typeEffect,45)}};typeEffect();
+
+function openGift(){document.getElementById('giftMsg').innerText="Surprise 💖 You just unlocked endless support, encouragement and positivity from Sakuu!"}
+
+function createHeart(){const h=document.createElement('div');h.className='heart';h.style.left=Math.random()*100+'vw';h.innerText='❤';document.body.appendChild(h);setTimeout(()=>h.remove(),6000)}
+setInterval(createHeart,450);
+
+function starry(){if(!document.body.classList.contains('night'))return;for(let i=0;i<120;i++){const s=document.createElement('div');s.className='star';s.style.top=Math.random()*100+'vh';s.style.left=Math.random()*100+'vw';document.body.appendChild(s)}}
+</script></body>
+</html>
